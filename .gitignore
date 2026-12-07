@@ -1,0 +1,8 @@
+/terraform-provider-nomploy
+/dist/
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+crash.log
